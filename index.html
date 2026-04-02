@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital System</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+            max-width: 500px;
+        }
+        h1 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        p {
+            color: #666;
+            margin-bottom: 30px;
+        }
+        .buttons {
+            display: flex;
+            gap: 10px;
+        }
+        .btn {
+            flex: 1;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        .btn-customer {
+            background: #667eea;
+            color: white;
+        }
+        .btn-customer:hover {
+            background: #764ba2;
+        }
+        .btn-admin {
+            background: #e74c3c;
+            color: white;
+        }
+        .btn-admin:hover {
+            background: #c0392b;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏥 Hospital System</h1>
+        <p>Select your portal to continue</p>
+        <div class="buttons">
+            <a href="customer_portal.html" class="btn btn-customer">👤 Patient Portal</a>
+            <a href="hospital_admin.html" class="btn btn-admin">👨‍⚕️ Admin Portal</a>
+        </div>
+    </div>
+</body>
+</html>
+```
+
+4. Scroll down, click **"Commit changes"**
+
+---
+
+**File 2: customer_portal.html**
+
+1. Click "Add file" → "Create new file"
+2. Name it: `customer_portal.html`
+3. Paste the customer portal code (from earlier)
+4. Click **"Commit changes"**
+
+---
+
+**File 3: hospital_admin.html**
+
+1. Click "Add file" → "Create new file"
+2. Name it: `hospital_admin.html`
+3. Paste the hospital admin code (from earlier)
+4. Click **"Commit changes"**
+
+---
+
+### **Step 4: Enable GitHub Pages**
+
+1. Click **"Settings"** (top right)
+2. Click **"Pages"** (left sidebar)
+3. Set:
+   - **Source:** "Deploy from a branch"
+   - **Branch:** "main"
+   - **Folder:** "/ (root)"
+4. Click **"Save"**
+
+Wait 2 minutes...
+
+---
+
+### **Step 5: Get Your URL**
+
+After 2 minutes, refresh Settings > Pages
+
+You'll see:
+```
+Your site is published at: https://YOUR-USERNAME.github.io/hospital-system
